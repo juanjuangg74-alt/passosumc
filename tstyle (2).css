@@ -1,0 +1,178 @@
+        /* =========================================
+           ESTILO GERAL
+        ========================================= */
+
+        html{
+            scroll-behavior: smooth;
+        }
+
+        body{
+            margin: 0;
+            padding: 0;
+
+            /* IMAGEM DE FUNDO */
+            background-image: url("plogo.jpeg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            min-height: 100vh;
+
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* CAMADA ESCURA */
+        .overlay{
+            background-color: rgba(0,0,0,0.6);
+            min-height: 100vh;
+            color: white;
+        }
+
+        /* =========================================
+           LOGO
+        ========================================= */
+
+        .logo{
+            width: 70px;
+            height: 70px;
+            object-fit: cover;
+        }
+
+        /* =========================================
+           CONTEÚDO PRINCIPAL
+        ========================================= */
+
+        .hero{
+            min-height: 80vh;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            text-align: center;
+        }
+
+        /* =========================================
+           SEÇÃO DAS PESSOAS
+        ========================================= */
+
+        .person-card{
+
+            background-color: rgba(255,255,255,0.1);
+
+            border: 1px solid rgba(255,255,255,0.2);
+
+            border-radius: 15px;
+
+            padding: 30px;
+
+            backdrop-filter: blur(5px);
+
+            transition: 0.3s;
+        }
+
+        /* EFEITO AO PASSAR O MOUSE */
+        .person-card:hover{
+            transform: scale(1.03);
+        }
+
+        /* NOME DAS PESSOAS */
+        .person-name{
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* =========================================
+           SEÇÃO SAIBA MAIS
+        ========================================= */
+
+        .about-section{
+            background-color: rgba(255,255,255,0.08);
+
+            border-radius: 20px;
+
+            padding: 40px;
+
+            backdrop-filter: blur(5px);
+        }
+    /* =========================================
+   BOTÃO PREMIUM PASSOS
+========================================= */
+
+.btn-brown{
+
+    background: linear-gradient(135deg, #8B5E3C, #5C3B28);
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 30px;
+
+    border-radius: 14px;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    transition: all 0.35s ease;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+/* BRILHO NO BOTÃO */
+.btn-brown::before{
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: -100%;
+
+    width: 100%;
+
+    height: 100%;
+
+    background: rgba(255,255,255,0.15);
+
+    transform: skewX(-25deg);
+
+    transition: 0.6s;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.btn-brown:hover{
+
+    transform: translateY(-4px) scale(1.03);
+
+    background: linear-gradient(135deg, #A47149, #6F4E37);
+
+    box-shadow: 0 14px 28px rgba(0,0,0,0.45);
+
+    color: white;
+}
+
+/* ANIMAÇÃO DO BRILHO */
+.btn-brown:hover::before{
+
+    left: 120%;
+}
+
+/* EFEITO AO CLICAR */
+.btn-brown:active{
+
+    transform: scale(0.96);
+}

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <!-- CONFIGURAÇÕES DO SITE -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- TÍTULO -->
+    <title>Passos</title>
+
+    <!-- BOOTSTRAP -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- CSS PERSONALIZADO -->
+    <link rel="stylesheet" href="tstyle (2).css">
+
+    <style>
+
+        /* =========================================
+           ESTILO GERAL
+        ========================================= */
+
+        html{
+            scroll-behavior: smooth;
+        }
+
+        body{
+            margin: 0;
+            padding: 0;
+
+            /* IMAGEM DE FUNDO */
+            background-image: url("model1.jpeg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            min-height: 100vh;
+
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+
+        /* CAMADA ESCURA */
+        .overlay{
+            background-color: rgba(0, 0, 0, 0.548);
+            min-height: 100vh;
+            color: white;
+        }
+
+        /* =========================================
+           LOGO
+        ========================================= */
+
+        .logo{
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+        }
+
+        /* =========================================
+           CONTEÚDO PRINCIPAL
+        ========================================= */
+
+        .hero{
+            min-height: 80vh;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            text-align: center;
+        }
+
+        /* =========================================
+           SEÇÃO DAS PESSOAS
+        ========================================= */
+
+        .person-card{
+
+            background-color: rgba(211, 113, 2, 0.288);
+
+            border: 1px solid rgba(255, 255, 255, 0);
+
+            border-radius: 15px;
+
+            padding: 30px;
+
+            backdrop-filter: blur(5px);
+
+            transition: 0.3s;
+        }
+
+        /* EFEITO AO PASSAR O MOUSE */
+        .person-card:hover{
+            transform: scale(1.03);
+        }
+
+        /* NOME DAS PESSOAS */
+        .person-name{
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* =========================================
+           SEÇÃO SAIBA MAIS
+        ========================================= */
+
+        .about-section{
+            background-color: rgba(197, 136, 4, 0.438);
+
+            border-radius: 20px;
+
+            padding: 40px;
+
+            backdrop-filter: blur(5px);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- =========================================
+         CAMADA ESCURA
+    ========================================= -->
+    <main class="overlay">
+
+        <!-- =========================================
+             CABEÇALHO
+        ========================================= -->
+        <header>
+
+            <!-- MENU -->
+            <nav class="navbar navbar-dark px-4">
+
+                <!-- LOGO -->
+                <a href="#" class="navbar-brand">
+
+                    <!-- TROQUE "logo.png" -->
+                    <img 
+                        src="brancolg.png" 
+                        alt="Logo do site"
+                        class="logo">
+
+                </a>
+
+            </nav>
+
+        </header>
+
+        <!-- =========================================
+             CONTEÚDO PRINCIPAL DA MARCA
+        ========================================= -->
+        <section class="container hero">
+
+            <article>
+
+                <!-- NOME DA MARCA -->
+                <h1 class="display-1 fw-bold">
+                    Passos
+                </h1>
+
+                <!-- FRASE -->
+                <p class="lead mt-4">
+
+                    Cada passo representa evolução, dedicação e crescimento.
+                    A Passos simboliza trajetória, identidade e futuro.
+
+                </p>
+
+                <!-- BOTÕES -->
+                <section class="mt-4">
+
+                    <!-- BOTÃO QUE LEVA PARA NOSSA EQUIPE -->
+                    <a 
+                        href="#nossa-equipe"
+                        class="btn btn-light btn-lg me-3">
+
+                        Conhecer
+
+                    </a>
+
+                    <!-- BOTÃO QUE LEVA PARA SAIBA MAIS -->
+                    <a 
+                        href="#saiba-mais"
+                        class="btn btn-outline-light btn-lg">
+                        
+
+                        Saiba Mais
+
+                    </a>
+
+                </section>
+
+            </article>
+
+        </section>
+
+        <!-- =========================================
+             SEÇÃO SAIBA MAIS
+        ========================================= -->
+        <section 
+            class="container py-5"
+            id="saiba-mais">
+
+            <article class="about-section text-center">
+
+                <h2 class="display-5 fw-bold mb-4">
+                    Sobre a Passos
+                </h2>
+
+                <p class="lead">
+
+                    Mais do que uma agência, a Passos representa movimento, evolução e presença. Trabalhamos com dedicação em cada detalhe,
+                     desenvolvendo campanhas, identidades visuais e estratégias digitais que aproximam marcas do seu público de forma única e marcante.
+
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- =========================================
+             SEÇÃO DAS PESSOAS
+        ========================================= -->
+        <section 
+            class="container py-5"
+            id="nossa-equipe">
+
+            <!-- TÍTULO -->
+            <header class="text-center mb-5">
+
+                <h2 class="display-5 fw-bold">
+                    Nossa Equipe
+                </h2>
+
+                <p class="lead">
+                    Conheça as pessoas do projeto
+                </p>
+
+            </header>
+
+            <!-- CARDS -->
+            <section class="row g-4">
+
+                <!-- PESSOA 1 -->
+                <article class="col-md-4">
+
+                    <section class="person-card text-center">
+
+                        <h2 class="person-name">
+                            GABRIEL DOS SANTOS
+                        </h2>
+
+                        <p>
+                            Diretor artístico!
+                        </p>
+
+                        <button 
+   
+                        class="btn btn-brown"
+   
+                        data-bs-toggle="modal"
+    
+                        data-bs-target="#modalPessoa1">
+
+   
+                        Saiba Mais
+
+</button>
+
+                    </section>
+
+                </article>
+
+                <!-- PESSOA 2 -->
+                <article class="col-md-4">
+
+                    <section class="person-card text-center">
+
+                        <h2 class="person-name">
+                            MATHEUS HENRIQUE
+                        </h2>
+
+                        <p>
+                            Diretor Criativo!
+                        </p>
+
+                        <button 
+                            class="btn btn-brown"
+
+                            data-bs-toggle="modal"
+
+                            data-bs-target="#modalPessoa2">
+
+                            Saiba Mais
+
+                        </button>
+
+                    </section>
+
+                </article>
+
+                <!-- PESSOA 3 -->
+                <article class="col-md-4">
+
+                    <section class="person-card text-center">
+
+                        <h2 class="person-name">
+                            ERIC PEREIRA
+                        </h2>
+
+                        <p>
+                            Diretor Criativo!
+                        </p>
+
+                        <button 
+                            class="btn btn-brown"
+
+                            data-bs-toggle="modal"
+
+                            data-bs-target="#modalPessoa3">
+
+                            Saiba Mais
+
+                        </button>
+
+                    </section>
+
+                </article>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- =========================================
+         MODAL PESSOA 1
+    ========================================= -->
+    <aside 
+        class="modal fade"
+        id="modalPessoa1">
+
+        <section class="modal-dialog">
+
+            <article class="modal-content">
+
+                <header class="modal-header">
+
+                    <h2 class="modal-title">
+                        Gabriel dos Santos
+                    </h2>
+
+                    <button 
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                    </button>
+
+                </header>
+
+                <section class="modal-body">
+
+                    <p>
+                        Sou diretor artístico apaixonado por transformar ideias em experiências visuais marcantes. Tenho criatividade, visão estética e atenção aos detalhes para desenvolver conceitos que transmitam identidade, emoção e autenticidade. Atuo na direção visual de projetos, coordenando elementos como iluminação, cenografia, cores e composição, sempre buscando criar algo único e impactante.
+                    </p>
+
+                </section>
+
+            </article>
+
+        </section>
+
+    </aside>
+
+    <!-- =========================================
+         MODAL PESSOA 2
+    ========================================= -->
+    <aside 
+        class="modal fade"
+        id="modalPessoa2">
+
+        <section class="modal-dialog">
+
+            <article class="modal-content">
+
+                <header class="modal-header">
+
+                    <h2 class="modal-title">
+                        Matheus Henrique Moraes
+                    </h2>
+
+                    <button 
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                    </button>
+
+                </header>
+
+                <section class="modal-body">
+
+                    <p>
+                        Sou diretor criativo apaixonado por desenvolver ideias inovadoras e transformar conceitos em projetos autênticos e impactantes. Tenho visão estratégica e criativa para criar conexões entre estética, comunicação e identidade visual, liderando processos criativos com originalidade e propósito. Busco sempre transmitir emoção, personalidade e inovação em cada projeto, unindo criatividade, direção e experiência visual.
+                    </p>
+
+                </section>
+
+            </article>
+
+        </section>
+
+    </aside>
+
+    <!-- =========================================
+         MODAL PESSOA 3
+    ========================================= -->
+    <aside 
+        class="modal fade"
+        id="modalPessoa3">
+
+        <section class="modal-dialog">
+
+            <article class="modal-content">
+
+                <header class="modal-header">
+
+                    <h2 class="modal-title">
+                        Eric  Pereira
+                    </h2>
+
+                    <button 
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                    </button>
+
+                </header>
+
+                <section class="modal-body">
+
+                    <p>
+                        Atuo como diretor criativo, desenvolvendo ideias e estratégias visuais que fortalecem a identidade da empresa. Além da direção criativa, também participo do planejamento de projetos, criação de campanhas e organização de processos internos, sempre buscando unir criatividade, comunicação e inovação para entregar resultados autênticos e impactantes.
+                    </p>
+
+                </section>
+
+            </article>
+
+        </section>
+
+    </aside>
+
+    <!-- SCRIPT BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
